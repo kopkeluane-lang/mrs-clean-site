@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mrs Clean Soluções em Dedetização</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon-mrsclean.png">
+
+  <style>
+    :root {
+      --azul-escuro: #0b355d;
+      --azul-medio: #144e78;
+      --vermelho: #d40000;
+      --branco: #ffffff;
+      --cinza-claro: #f5f5f5;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: var(--cinza-claro);
+      color: #333;
+    }
+
+    /* ===== HEADER COM IMAGEM DE FUNDO ===== */
+    header {
+      background:
+        linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+        url("bg-mrs-clean.png") center/cover no-repeat;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header img {
+      width: 140px;
+      max-width: 100%;
+      height: auto;
+      background: #ffffff;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      color: var(--azul-escuro);
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    header h2 {
+      color: var(--azul-medio);
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      font-size: 18px;
+      color: #444;
+    }
+
+    /* ===== MENU ===== */
+    nav {
+      background: var(--azul-escuro);
+      text-align: center;
+      padding: 12px;
+    }
+
+    nav a {
+      color: var(--branco);
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== SEÇÕES ===== */
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h3 {
+      color: var(--azul-escuro);
+      margin-bottom: 20px;
+      font-size: 28px;
+      text-align: center;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--branco);
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    /* ===== WHATSAPP FLUTUANTE ===== */
+    .whatsapp {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      background: #25d366;
+      color: white;
+      padding: 15px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      z-index: 999;
+    }
+
+    .whatsapp:hover {
+      background: #1ebc59;
+    }
+
+    /* ===== RODAPÉ ===== */
+    footer {
+      background: var(--azul-escuro);
+      color: var(--branco);
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* ===== RESPONSIVO ===== */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 28px;
+      }
+
+      header h2 {
+        font-size: 18px;
+      }
+
+      header img {
+        width: 110px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="logo-mrs-clean.png" alt="Mrs Clean Soluções em Dedetização">
+    <h1>Mrs Clean Soluções em Dedetização</h1>
+    <h2>Controle de Pragas Urbanas</h2>
+    <p>Proteção para quem você ama</p>
+  </header>
+
+  <!-- MENU -->
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#diferenciais">Diferenciais</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <h3>Sobre Nós</h3>
+    <p style="text-align:center;">
+      Atuamos em Paraíba do Sul, Três Rios, Levy Gasparian, Bemposta,
+      Paty dos Alferes e região, cuidando da sua casa ou comércio com
+      zelo, eficiência e responsabilidade.
+    </p>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos">
+    <h3>Nossos Serviços</h3>
+    <div class="cards">
+      <div class="card">Dedetização Residencial</div>
+      <div class="card">Dedetização Comercial</div>
+      <div class="card">Controle de Roedores</div>
+      <div class="card">Controle de Insetos</div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section id="diferenciais">
+    <h3>Por que escolher a Mrs Clean?</h3>
+    <div class="cards">
+      <div class="card">Equipe qualificada</div>
+      <div class="card">Produtos seguros e eficazes</div>
+      <div class="card">Atendimento humanizado</div>
+      <div class="card">Compromisso com sua saúde</div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <h3>Fale Conosco</h3>
+    <p style="text-align:center;">
+      📍 Paraíba do Sul e região<br>
+      📞 WhatsApp: (24) 99327-0020
+    </p>
+  </section>
+
+  <!-- WHATSAPP -->
+  <a class="whatsapp" href="https://wa.me/5524993270020" target="_blank">
+    💬 WhatsApp
+  </a>
+
+  <!-- RODAPÉ -->
+  <footer>
+    © 2026 Mrs Clean Soluções em Dedetização — Todos os direitos reservados
+  </footer>
+
+</body>
+</html>
